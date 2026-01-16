@@ -1,0 +1,7 @@
+{
+  "name": "LaundryOS - Supreme Edition",
+  "description": "A high-performance glassmorphism-style ERP for modern laundry businesses, inspired by futuristic UI designs with comprehensive order tracking and financial management.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
